@@ -1,0 +1,9 @@
+# Versions used in the original analysis should be preferred when available.
+pyddm
+numpy
+pandas
+scipy
+matplotlib
+joblib
+openpyxl
+xlrd
